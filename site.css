@@ -21,3 +21,5 @@
 .content > .resource-link{display:table;margin:1rem auto}
 .content button:not(.quiz-option){display:table;margin-left:auto;margin-right:auto}
 .collection-exercises > li::marker{font-weight:700}
+/* Seminar 10 gain diagram: 140.621pt wide, labels \small (9pt); this width sets them at the KaTeX size of the text math, 1.21em (Josep, 4 December) */
+.seminar-context .tex-figure[src^="img/seminar10-"]{width:18.9em}
